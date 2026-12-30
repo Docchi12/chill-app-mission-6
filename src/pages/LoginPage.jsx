@@ -1,12 +1,19 @@
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import AuthLayout from "../components/AuthLayout";
 import InputField from "../components/InputField";
 import Button from "../components/Button";
 
 function LoginPage() {
+  const navigate = useNavigate();
   return (
     <AuthLayout title="Masuk" subtitle="Selamat datang kembali!">
-      <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+      <form
+        className="space-y-4"
+        onSubmit={(e) => {
+          e.preventDefault();
+          navigate("/home");
+        }}
+      >
         <InputField label="Username" placeholder="Masukkan username" />
         <InputField
           label="Kata Sandi"
