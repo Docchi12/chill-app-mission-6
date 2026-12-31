@@ -1,16 +1,14 @@
-# Chill App
+# Chill App - Interaktif
 
-Mission 1 Frontend: website statis movie streaming dengan React.
+Lanjutan website Chill dengan React: state, array object, dan CRUD.
 
-**Demo:** https://chill-app-seven.vercel.app/
+**Demo:** https://chill-app-v2.vercel.app/
 
-## Halaman
-- Masuk (`/`)
-- Daftar (`/register`)
-- Beranda (`/home`)
-
-## Teknologi
-React, Vite, Tailwind CSS, React Router
+## Fitur
+- CRUD Daftar Saya (tambah, tampil, ubah, hapus) yang tampil di Beranda
+- Notifikasi setelah aksi
+- Halaman Beranda, Series, Film, dan Daftar Saya
+- Responsif untuk desktop dan mobile
 
 ## Menjalankan di lokal
 1. `npm install`
