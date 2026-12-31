@@ -3,9 +3,11 @@ import { Routes, Route } from "react-router";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
 import HomePage from "./pages/HomePage";
+import DaftarSayaPage from "./pages/DaftarSayaPage";
+import { myListData } from "./data/movies";
 
 function App() {
-  const [myList, setMyList] = useState([]);
+  const [myList, setMyList] = useState(myListData);
 
   // CREATE
   const addMovie = (movie) => {
@@ -38,6 +40,16 @@ function App() {
           <HomePage
             myList={myList}
             onAdd={addMovie}
+            onUpdate={updateMovie}
+            onDelete={deleteMovie}
+          />
+        }
+      />
+      <Route
+        path="/daftar-saya"
+        element={
+          <DaftarSayaPage
+            myList={myList}
             onUpdate={updateMovie}
             onDelete={deleteMovie}
           />

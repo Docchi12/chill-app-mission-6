@@ -40,3 +40,20 @@ export const newRelease = [
   { ...allOfUs, badge: "new" },
   movie("Missing", "missing"),
 ];
+
+const saved = (title, file, badge) => movie(title, file, { id: title, badge });
+
+export const myListData = [
+  saved("All of Us Are Dead", "all-of-us-are-dead", "new"),
+  saved("Baymax!", "baymax"),
+  saved("My Hero Academia", "my-hero-academia", "new"),
+  saved("Blue Lock", "blue-lock", "new"),
+  saved("Ted Lasso", "ted-lasso", "new"),
+  saved("Duty After School", "duty-after-school", "new"),
+  saved("Suzume", "suzume", "top"),
+  saved("Guardians of the Galaxy", "guardians", "top"),
+  saved("Spider-Man", "spiderman"),
+  saved("Sonic", "sonic"),
+  saved("Megan", "megan"),
+  saved("Dilan", "dilan"),
+];
