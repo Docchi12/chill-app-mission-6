@@ -1,15 +1,20 @@
-function Hero() {
+function Hero({
+  title = "Duty After School",
+  description = "Sebuah benda tak dikenal mengambil alih dunia. Dalam keputusasaan, Departemen Pertahanan mulai merekrut lebih banyak tentara, termasuk siswa sekolah menengah. Mereka pun segera menjadi pejuang garis depan dalam perang.",
+  image = "/images/hero.jpg",
+  children,
+}) {
   return (
-    <header className="relative h-64 bg-[url('/images/hero.jpg')] bg-cover bg-center md:h-[600px]">
+    <header
+      className="relative h-64 bg-cover bg-center md:h-[600px]"
+      style={{ backgroundImage: `url(${image})` }}
+    >
       <div className="absolute inset-0 bg-linear-to-t from-header to-transparent" />
-
+      <div className="absolute left-4 top-4 z-20 md:left-16">{children}</div>
       <div className="absolute inset-x-0 bottom-0 px-4 pb-4 md:px-16 md:pb-10">
-        <h1 className="text-2xl font-bold md:text-5xl">Duty After School</h1>
+        <h1 className="text-2xl font-bold md:text-5xl">{title}</h1>
         <p className="mt-2 line-clamp-2 max-w-xl text-xs md:line-clamp-none md:text-base">
-          Sebuah benda tak dikenal mengambil alih dunia. Dalam keputusasaan,
-          Departemen Pertahanan mulai merekrut lebih banyak tentara, termasuk
-          siswa sekolah menengah. Mereka pun segera menjadi pejuang garis depan
-          dalam perang.
+          {description}
         </p>
 
         <div className="mt-3 flex items-center gap-2 text-xs md:mt-6 md:text-base">
