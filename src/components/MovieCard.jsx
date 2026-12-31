@@ -1,4 +1,4 @@
-function Badge({ type }) {
+export function Badge({ type }) {
   if (type === "new") {
     return (
       <span className="absolute left-2 top-2 rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-semibold">
@@ -20,7 +20,18 @@ function Badge({ type }) {
 
 const circle = "flex h-9 w-9 items-center justify-center rounded-full";
 
-function MovieCard({ title, image, hover, badge, rating, wide = false }) {
+function MovieCard({
+  title,
+  image,
+  hover,
+  badge,
+  rating,
+  wide = false,
+  onAdd,
+}) {
+
+  const add = () => onAdd?.({ title, image, hover, badge });
+  
   return (
     <div
       className={`group relative shrink-0 cursor-pointer md:w-auto ${wide ? "w-64" : "w-24"}`}
@@ -31,6 +42,16 @@ function MovieCard({ title, image, hover, badge, rating, wide = false }) {
         className={`w-full rounded-lg object-cover ${wide ? "aspect-video" : "aspect-2/3"}`}
       />
       <Badge type={badge} />
+
+      {onAdd && (
+        <button
+          onClick={add}
+          aria-label="Tambah ke daftar"
+          className="absolute bottom-10 right-1 h-7 w-7 rounded-full bg-black/70 text-sm md:hidden"
+        >
+          +
+        </button>
+      )}
 
       {wide && (
         <div className="absolute inset-x-0 bottom-0 flex justify-between gap-2 rounded-b-lg bg-linear-to-t from-black p-3 text-xs">
@@ -59,6 +80,7 @@ function MovieCard({ title, image, hover, badge, rating, wide = false }) {
             </button>
             <button
               aria-label="Tambah ke daftar"
+              onClick={add}
               className={`${circle} border border-white/40`}
             >
               <svg
