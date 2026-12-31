@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", sans-serif;
+
+  --color-primary: #3254ff;
+  --color-primary-800: #0f1e93;
+  --color-paper: #22282a;
+  --color-body: #2f3334;
+  --color-header: #181a1c;
+  --color-extra: #3d4142;
+  --color-light: #eae7fc;
+}
