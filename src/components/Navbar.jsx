@@ -2,7 +2,11 @@ import { useState } from "react";
 import { Link } from "react-router";
 import Logo from "./Logo";
 
-const menus = ["Series", "Film", "Daftar Saya"];
+const menus = [
+  { label: "Series", to: "/series" },
+  { label: "Film", to: "/film" },
+  { label: "Daftar Saya", to: "/daftar-saya" },
+];
 
 const profileMenus = [
   {
@@ -21,18 +25,22 @@ function Navbar() {
   return (
     <nav className="relative z-30 flex items-center justify-between bg-header px-4 py-3 md:px-16 md:py-5">
       <div className="flex items-center gap-4 md:gap-12">
-        <img
-          src="/images/logo-icon.png"
-          alt="CHILL"
-          className="h-5 w-auto md:hidden"
-        />
-        <div className="hidden md:block">
-          <Logo />
-        </div>
+        <Link to="/home">
+          <img
+            src="/images/logo-icon.png"
+            alt="CHILL"
+            className="h-5 w-auto md:hidden"
+          />
+        </Link>
+        <Link to="/home">
+          <div className="hidden md:block">
+            <Logo />
+          </div>
+        </Link>
         <ul className="flex gap-4 text-xs md:gap-12 md:text-base">
           {menus.map((menu) => (
-            <li key={menu}>
-              <a href="#">{menu}</a>
+            <li key={menu.to}>
+              <Link to={menu.to}>{menu.label}</Link>
             </li>
           ))}
         </ul>
