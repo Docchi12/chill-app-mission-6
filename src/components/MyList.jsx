@@ -47,6 +47,7 @@ function MyListCard({ movie, onUpdate, onDelete }) {
             <option value="">Tanpa label</option>
             <option value="new">Episode Baru</option>
             <option value="top">Top 10</option>
+            <option value="premium">Premium</option>
           </select>
           <div className="flex gap-1">
             <button

@@ -5,6 +5,8 @@ import RegisterPage from "./pages/RegisterPage";
 import HomePage from "./pages/HomePage";
 import DaftarSayaPage from "./pages/DaftarSayaPage";
 import { myListData } from "./data/movies";
+import CatalogPage from "./pages/CatalogPage";
+import { seriesPage, filmPage } from "./data/pages";
 
 function App() {
   const [myList, setMyList] = useState(myListData);
@@ -54,6 +56,14 @@ function App() {
             onDelete={deleteMovie}
           />
         }
+      />
+      <Route
+        path="/series"
+        element={<CatalogPage key="series" {...seriesPage} onAdd={addMovie} />}
+      />
+      <Route
+        path="/film"
+        element={<CatalogPage key="film" {...filmPage} onAdd={addMovie} />}
       />
     </Routes>
   );
