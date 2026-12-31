@@ -1,7 +1,7 @@
 function Hero() {
   return (
     <header className="relative h-64 bg-[url('/images/hero.jpg')] bg-cover bg-center md:h-[600px]">
-      <div className="absolute inset-0 bg-linear-to-t from-[#181A1C] to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-t from-header to-transparent" />
 
       <div className="absolute inset-x-0 bottom-0 px-4 pb-4 md:px-16 md:pb-10">
         <h1 className="text-2xl font-bold md:text-5xl">Duty After School</h1>
@@ -13,7 +13,7 @@ function Hero() {
         </p>
 
         <div className="mt-3 flex items-center gap-2 text-xs md:mt-6 md:text-base">
-          <button className="rounded-full bg-blue-900 px-4 py-1.5 font-semibold">
+          <button className="rounded-full bg-primary-800 px-4 py-1.5 font-semibold">
             Mulai
           </button>
           <button className="flex items-center gap-2 rounded-full bg-neutral-800 px-4 py-1.5 font-semibold">

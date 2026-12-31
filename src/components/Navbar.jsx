@@ -19,7 +19,7 @@ function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="relative z-30 flex items-center justify-between bg-[#181A1C] px-4 py-3 md:px-16 md:py-5">
+    <nav className="relative z-30 flex items-center justify-between bg-header px-4 py-3 md:px-16 md:py-5">
       <div className="flex items-center gap-4 md:gap-12">
         <img
           src="/images/logo-icon.png"
@@ -56,7 +56,7 @@ function Navbar() {
         </button>
 
         {open && (
-          <div className="absolute right-0 top-full mt-2 w-40 rounded bg-[#181A1C] p-3 text-sm shadow-lg">
+          <div className="absolute right-0 top-full mt-2 w-40 rounded bg-header p-3 text-sm shadow-lg">
             {profileMenus.map((item) => (
               <Link
                 key={item.label}

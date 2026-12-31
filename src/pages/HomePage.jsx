@@ -11,7 +11,7 @@ import Footer from "../components/Footer";
 
 function HomePage() {
   return (
-    <div className="min-h-screen bg-[#181A1C] text-white">
+    <div className="min-h-screen bg-header text-white">
       <Navbar />
       <Hero />
       <main className="space-y-8 py-8 md:space-y-12">

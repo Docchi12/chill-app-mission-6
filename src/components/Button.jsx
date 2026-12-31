@@ -1,6 +1,6 @@
 function Button({ children, variant = "primary", type = "button" }) {
   const styles = {
-    primary: "bg-neutral-700 hover:bg-neutral-600",
+    primary: "bg-extra hover:bg-body",
     outline: "border border-white/25 hover:bg-white/10",
   };
 

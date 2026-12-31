@@ -1,7 +1,7 @@
 function Badge({ type }) {
   if (type === "new") {
     return (
-      <span className="absolute left-2 top-2 rounded-full bg-blue-900 px-2 py-0.5 text-[10px] font-semibold">
+      <span className="absolute left-2 top-2 rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-semibold">
         Episode Baru
       </span>
     );
@@ -40,7 +40,7 @@ function MovieCard({ title, image, hover, badge, rating, wide = false }) {
       )}
 
       <div
-        className={`absolute top-1/2 z-20 hidden -translate-y-1/2 overflow-hidden rounded-lg bg-[#181A1C] shadow-2xl shadow-black md:group-hover:block ${wide ? "-left-[5%] w-[110%]" : "-left-[20%] w-[140%]"}`}
+        className={`absolute top-1/2 z-20 hidden -translate-y-1/2 overflow-hidden rounded-lg bg-header shadow-2xl shadow-black md:group-hover:block ${wide ? "-left-[5%] w-[110%]" : "-left-[20%] w-[140%]"}`}
       >
         <img
           src={hover ?? image}
