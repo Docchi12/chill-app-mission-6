@@ -11,3 +11,9 @@
   --color-extra: #3d4142;
   --color-light: #eae7fc;
 }
+
+@layer base {
+  button:not(:disabled), select {
+    cursor: pointer;
+  }
+}
